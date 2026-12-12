@@ -1,1 +1,79 @@
-Ly8gZnVuY3Rpb25zL3Ntcy5qcyAg4oaSICDot6/nlLEgUE9TVCAvc21z77yIR0VUL+WFtuWug+aWueazlei/lOWbniA0MDXvvIkKaW1wb3J0IHsganNvbiwgY2hlY2tUb2tlbiwgcmVhZEpzb25MaW1pdGVkLCBwaWNrU3RyaW5nIH0gZnJvbSAnLi9fbGliL2luZ2VzdC5qcyc7Cgpjb25zdCBDTEVBTl9TUUwgPSAiREVMRVRFIEZST00gc21zIFdIRVJFIHJlY2VpdmVkX2F0IDwgZGF0ZXRpbWUoJ25vdycsICctMTQgZGF5cycpIjsKCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBvblJlcXVlc3RQb3N0KGNvbnRleHQpIHsKICBjb25zdCB7IHJlcXVlc3QsIGVudiB9ID0gY29udGV4dDsKCiAgLy8g4pGgIHRva2VuIOagoemqjO+8iOW4uOmHj+aXtumXtOavlOi+g++8m+acqumFjee9riBXRUJIT09LX1RPS0VOIOWImeS4gOW+i+aLkue7ne+8iQogIGlmICghY2hlY2tUb2tlbihyZXF1ZXN0LCBlbnYpKSB7CiAgICByZXR1cm4ganNvbih7IG9rOiBmYWxzZSwgZXJyb3I6ICd1bmF1dGhvcml6ZWQnIH0sIDQwMSk7CiAgfQoKICAvLyDikaEg6K+75Y+W5bm26ZmQ5rWB6K+35rGC5L2T77yIMjU2S0Ig6Ieq6ZmQ77yJCiAgY29uc3QgcmVhZCA9IGF3YWl0IHJlYWRKc29uTGltaXRlZChyZXF1ZXN0KTsKICBpZiAoIXJlYWQub2spIHJldHVybiByZWFkLnJlc3BvbnNlOwogIGNvbnN0IGJvZHkgPSByZWFkLmRhdGE7CgogIC8vIOKRoiDop6PmnpDlrZfmrrXvvIjlhbzlrrkgU21zRm9yd2FyZGVyIOaooeadv+S4juW4uOingeWtl+auteWQje+8iQogIGNvbnN0IGZyb20gPSBwaWNrU3RyaW5nKGJvZHksIFsnZnJvbScsICdmcm9tX2FkZHInLCAnc2VuZGVyJywgJ3Bob25lJ10pOwogIGNvbnN0IHRleHQgPSBwaWNrU3RyaW5nKGJvZHksIFsndGV4dCcsICdtc2cnLCAnY29udGVudCcsICdzbXMnXSk7CgogIGNvbnN0IGZyb21BZGRyID0gZnJvbSA/PyAndW5rbm93bic7CiAgY29uc3Qgc21zVGV4dCA9IHRleHQgPz8gJyc7CiAgaWYgKGZyb21BZGRyLmxlbmd0aCA+IDY0IHx8IHNtc1RleHQubGVuZ3RoID09PSAwKSB7CiAgICByZXR1cm4ganNvbih7IG9rOiBmYWxzZSwgZXJyb3I6ICdtaXNzaW5nIHRleHQnIH0sIDQwMCk7CiAgfQoKICAvLyDikaMg5YaZIEQx77ybcmF3X2pzb24g5L+d55WZ5Y6f5paH5L6/5LqO5o6S6ZSZ77yM5oiq5pat5YiwIDIwMDAg5a2X56ymCiAgbGV0IHJhd1N0cjsKICB0cnkgewogICAgcmF3U3RyID0gSlNPTi5zdHJpbmdpZnkoYm9keSk7CiAgfSBjYXRjaCB7CiAgICByYXdTdHIgPSAnJzsKICB9CiAgY29uc3QgcmF3SnNvbiA9IHJhd1N0ci5sZW5ndGggPiAyMDAwID8gcmF3U3RyLnNsaWNlKDAsIDIwMDApIDogcmF3U3RyOwoKICBsZXQgcmVzdWx0OwogIHRyeSB7CiAgICByZXN1bHQgPSBhd2FpdCBlbnYuREIKICAgICAgLnByZXBhcmUoJ0lOU0VSVCBJTlRPIHNtcyAoZnJvbV9hZGRyLCB0ZXh0LCByYXdfanNvbikgVkFMVUVTICg/LCA/LCA/KScpCiAgICAgIC5iaW5kKGZyb21BZGRyLCBzbXNUZXh0LCByYXdKc29uKQogICAgICAucnVuKCk7CiAgfSBjYXRjaCAoZXJyKSB7CiAgICBjb25zb2xlLmVycm9yKCdbc21zXSBpbnNlcnQgZmFpbGVkOicsIGVyciAmJiBlcnIubWVzc2FnZSk7CiAgICByZXR1cm4ganNvbih7IG9rOiBmYWxzZSwgZXJyb3I6ICdpbnNlcnQgZmFpbGVkJyB9LCA1MDApOwogIH0KCiAgY29uc3QgaWQgPSByZXN1bHQ/Lm1ldGE/Lmxhc3Rfcm93X2lkID8/IG51bGw7CgogIC8vIOKRpCDpobrmiYvmuIXnkIYgMTQg5aSp5Lul5YmN55qE5pWw5o2u77yI5riF55CG5aSx6LSl5LiN5b2x5ZON5pys5qyh5YaZ5YWl57uT5p6c77yJCiAgdHJ5IHsKICAgIGF3YWl0IGVudi5EQi5wcmVwYXJlKENMRUFOX1NRTCkucnVuKCk7CiAgfSBjYXRjaCAoZXJyKSB7CiAgICBjb25zb2xlLndhcm4oJ1tzbXNdIGNsZWFudXAgZmFpbGVkOicsIGVyciAmJiBlcnIubWVzc2FnZSk7CiAgfQoKICAvLyDikaUg5Y+q6K6w5b2VIGlkIC8g5p2l5rqQIC8g6ZW/5bqm77yM57ud5LiN6K6w5b2V5q2j5paHCiAgY29uc29sZS5sb2coSlNPTi5zdHJpbmdpZnkoewogICAgdGFnOiAnc21zLmluZ2VzdCcsCiAgICBpZCwKICAgIGZyb206IGZyb21BZGRyLAogICAgYnl0ZXM6IHJlYWQuYnl0ZXMsCiAgICBsZW46IHNtc1RleHQubGVuZ3RoLAogICAgb2s6IHRydWUsCiAgfSkpOwoKICByZXR1cm4ganNvbih7IG9rOiB0cnVlLCBpZCB9KTsKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIG9uUmVxdWVzdEdldCgpIHsKICByZXR1cm4ganNvbih7IG9rOiBmYWxzZSwgZXJyb3I6ICdtZXRob2Qgbm90IGFsbG93ZWQnIH0sIDQwNSwgeyBhbGxvdzogJ1BPU1QnIH0pOwp9CgovLyDlhZzlupXvvJpQVVQvUEFUQ0gvREVMRVRFIOetieWQjOagtyA0MDUKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIG9uUmVxdWVzdChjb250ZXh0KSB7CiAgaWYgKGNvbnRleHQucmVxdWVzdC5tZXRob2QgPT09ICdQT1NUJykgcmV0dXJuIG9uUmVxdWVzdFBvc3QoY29udGV4dCk7CiAgcmV0dXJuIGpzb24oeyBvazogZmFsc2UsIGVycm9yOiAnbWV0aG9kIG5vdCBhbGxvd2VkJyB9LCA0MDUsIHsgYWxsb3c6ICdQT1NUJyB9KTsKfQo=
+// functions/sms.js  →  路由 POST /sms（GET/其它方法返回 405）
+import { json, checkToken, readJsonLimited, pickString } from './_lib/ingest.js';
+
+const CLEAN_SQL = "DELETE FROM sms WHERE received_at < datetime('now', '-14 days')";
+
+export async function onRequestPost(context) {
+  const { request, env } = context;
+
+  // ① token 校验（常量时间比较；未配置 WEBHOOK_TOKEN 则一律拒绝）
+  if (!checkToken(request, env)) {
+    return json({ ok: false, error: 'unauthorized' }, 401);
+  }
+
+  // ② 读取并限流请求体（256KB 自限）
+  const read = await readJsonLimited(request);
+  if (!read.ok) return read.response;
+  const body = read.data;
+
+  // ③ 解析字段（兼容 SmsForwarder 模板与常见字段名）
+  const from = pickString(body, ['from', 'from_addr', 'sender', 'phone']);
+  const text = pickString(body, ['text', 'msg', 'content', 'sms']);
+
+  const fromAddr = from ?? 'unknown';
+  const smsText = text ?? '';
+  if (fromAddr.length > 64 || smsText.length === 0) {
+    return json({ ok: false, error: 'missing text' }, 400);
+  }
+
+  // ④ 写 D1；raw_json 保留原文便于排错，截断到 2000 字符
+  let rawStr;
+  try {
+    rawStr = JSON.stringify(body);
+  } catch {
+    rawStr = '';
+  }
+  const rawJson = rawStr.length > 2000 ? rawStr.slice(0, 2000) : rawStr;
+
+  let result;
+  try {
+    result = await env.DB
+      .prepare('INSERT INTO sms (from_addr, text, raw_json) VALUES (?, ?, ?)')
+      .bind(fromAddr, smsText, rawJson)
+      .run();
+  } catch (err) {
+    console.error('[sms] insert failed:', err && err.message);
+    return json({ ok: false, error: 'insert failed' }, 500);
+  }
+
+  const id = result?.meta?.last_row_id ?? null;
+
+  // ⑤ 顺手清理 14 天以前的数据（清理失败不影响本次写入结果）
+  try {
+    await env.DB.prepare(CLEAN_SQL).run();
+  } catch (err) {
+    console.warn('[sms] cleanup failed:', err && err.message);
+  }
+
+  // ⑥ 只记录 id / 来源 / 长度，绝不记录正文
+  console.log(JSON.stringify({
+    tag: 'sms.ingest',
+    id,
+    from: fromAddr,
+    bytes: read.bytes,
+    len: smsText.length,
+    ok: true,
+  }));
+
+  return json({ ok: true, id });
+}
+
+export async function onRequestGet() {
+  return json({ ok: false, error: 'method not allowed' }, 405, { allow: 'POST' });
+}
+
+// 兜底：PUT/PATCH/DELETE 等同样 405
+export async function onRequest(context) {
+  if (context.request.method === 'POST') return onRequestPost(context);
+  return json({ ok: false, error: 'method not allowed' }, 405, { allow: 'POST' });
+}
