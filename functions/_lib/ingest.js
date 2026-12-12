@@ -1,1 +1,130 @@
-Ly8gZnVuY3Rpb25zL19saWIvaW5nZXN0LmpzCi8vIOWFrOWFseW3peWFt++8mue7n+S4gOWTjeW6lOOAgeW4uOmHj+aXtumXtCB0b2tlbiDmoKHpqozjgIHluKbkuIrpmZDnmoQgSlNPTiDor7vlj5bjgIIKLy8g5LiL5YiS57q/55uu5b2V5LiN5Lya6KKr5b2T5oiQ6Lev55Sx77yM5Y+q6IO96KKrIEZ1bmN0aW9uIOaWh+S7tiBpbXBvcnTjgIIKCmV4cG9ydCBjb25zdCBNQVhfQk9EWV9CWVRFUyA9IDI1NiAqIDEwMjQ7IC8vIDI1NktCCgovKiog57uf5LiAIEpTT04g5ZON5bqU77yI56aB5q2i57yT5a2Y77yM6YG/5YWN5pWP5oSf5pWw5o2u6KKrIENETiDnvJPlrZjvvIkgKi8KZXhwb3J0IGZ1bmN0aW9uIGpzb24oZGF0YSwgc3RhdHVzID0gMjAwLCBleHRyYUhlYWRlcnMgPSB7fSkgewogIHJldHVybiBuZXcgUmVzcG9uc2UoSlNPTi5zdHJpbmdpZnkoZGF0YSksIHsKICAgIHN0YXR1cywKICAgIGhlYWRlcnM6IHsKICAgICAgJ2NvbnRlbnQtdHlwZSc6ICdhcHBsaWNhdGlvbi9qc29uOyBjaGFyc2V0PXV0Zi04JywKICAgICAgJ2NhY2hlLWNvbnRyb2wnOiAnbm8tc3RvcmUnLAogICAgICAuLi5leHRyYUhlYWRlcnMsCiAgICB9LAogIH0pOwp9CgpmdW5jdGlvbiB0b0J5dGVzKHMpIHsKICByZXR1cm4gbmV3IFRleHRFbmNvZGVyKCkuZW5jb2RlKHMpOwp9CgovKioKICog5bi46YeP5pe26Ze05q+U6L6D77ya6YCQ5a2X6IqC5byC5oiW57Sv5Yqg77yM6ZW/5bqm5LiN5ZCM5Lmf6LWw5a6M5pW05b6q546v44CCCiAqIOS4jeiDveeUqCA9PT0g5q+U6L6DIHRva2Vu77yI5a2X56ym5Liy5q+U6L6D5piv55+t6Lev55qE77yM5a2Y5Zyo5pe25bqP5rOE6Zyy77yJ44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gc2FmZUVxdWFsKGEsIGIpIHsKICBjb25zdCB4ID0gdG9CeXRlcyhTdHJpbmcoYSkpOwogIGNvbnN0IHkgPSB0b0J5dGVzKFN0cmluZyhiKSk7CiAgY29uc3QgbGVuID0gTWF0aC5tYXgoeC5sZW5ndGgsIHkubGVuZ3RoKTsKICBsZXQgZGlmZiA9IHgubGVuZ3RoIF4geS5sZW5ndGg7CiAgZm9yIChsZXQgaSA9IDA7IGkgPCBsZW47IGkrKykgewogICAgZGlmZiB8PSAoeFtpXSA/PyAwKSBeICh5W2ldID8/IDApOwogIH0KICByZXR1cm4gZGlmZiA9PT0gMDsKfQoKLyoqCiAqIOagoemqjCB0b2tlbu+8mgogKiAgMSkg5pyq6YWN572uIFdFQkhPT0tfVE9LRU4g4oaSIOS4gOW+i+aLkue7nQogKiAgMikg5LyY5YWIIFgtV2ViaG9vay1Ub2tlbgogKiAgMykg5YW25qyhIEF1dGhvcml6YXRpb246IEJlYXJlciA8dG9rZW4+CiAqLwpleHBvcnQgZnVuY3Rpb24gY2hlY2tUb2tlbihyZXF1ZXN0LCBlbnYpIHsKICBjb25zdCBleHBlY3RlZCA9IGVudi5XRUJIT09LX1RPS0VOOwogIGlmICh0eXBlb2YgZXhwZWN0ZWQgIT09ICdzdHJpbmcnIHx8IGV4cGVjdGVkLmxlbmd0aCA9PT0gMCkgewogICAgY29uc29sZS53YXJuKCdbc21zXSBXRUJIT09LX1RPS0VOIG5vdCBjb25maWd1cmVkLCByZWplY3QgYWxsIHJlcXVlc3RzJyk7CiAgICByZXR1cm4gZmFsc2U7CiAgfQoKICBjb25zdCBkaXJlY3QgPSByZXF1ZXN0LmhlYWRlcnMuZ2V0KCd4LXdlYmhvb2stdG9rZW4nKTsKICBpZiAodHlwZW9mIGRpcmVjdCA9PT0gJ3N0cmluZycgJiYgc2FmZUVxdWFsKGRpcmVjdC50cmltKCksIGV4cGVjdGVkKSkgewogICAgcmV0dXJuIHRydWU7CiAgfQoKICBjb25zdCBhdXRoID0gcmVxdWVzdC5oZWFkZXJzLmdldCgnYXV0aG9yaXphdGlvbicpIHx8ICcnOwogIGNvbnN0IG0gPSAvXkJlYXJlclxzKyguKykkL2kuZXhlYyhhdXRoLnRyaW0oKSk7CiAgaWYgKG0gJiYgc2FmZUVxdWFsKG1bMV0udHJpbSgpLCBleHBlY3RlZCkpIHsKICAgIHJldHVybiB0cnVlOwogIH0KCiAgcmV0dXJuIGZhbHNlOwp9CgovKioKICog6K+75Y+WIEpTT04g5bm25YGa5aSn5bCP6ZmQ5Yi277yaCiAqICAtIENvbnRlbnQtTGVuZ3RoIOi2hemZkOebtOaOpSA0MTPvvJsKICogIC0g5pegIENvbnRlbnQtTGVuZ3Ro77yIY2h1bmtlZO+8ieaXtui+ueivu+i+ueiuoeaVsO+8jOi2hemZkOeri+WNs+WPlua2iOi/lOWbniA0MTPvvJsKICogIC0g6Kej5p6Q5aSx6LSl6L+U5ZueIDQwMOOAggogKiDov5Tlm54geyBvazogdHJ1ZSwgZGF0YSwgYnl0ZXMgfSDmiJYgeyBvazogZmFsc2UsIHJlc3BvbnNlIH3jgIIKICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiByZWFkSnNvbkxpbWl0ZWQocmVxdWVzdCwgbWF4Qnl0ZXMgPSBNQVhfQk9EWV9CWVRFUykgewogIGNvbnN0IHRvb0xhcmdlID0gKCkgPT4KICAgIGpzb24oeyBvazogZmFsc2UsIGVycm9yOiAncGF5bG9hZCB0b28gbGFyZ2UnLCBtYXhCeXRlcyB9LCA0MTMpOwogIGNvbnN0IGJhZEpzb24gPSAoKSA9PiBqc29uKHsgb2s6IGZhbHNlLCBlcnJvcjogJ2ludmFsaWQganNvbicgfSwgNDAwKTsKCiAgY29uc3QgZGVjbGFyZWQgPSBOdW1iZXIocmVxdWVzdC5oZWFkZXJzLmdldCgnY29udGVudC1sZW5ndGgnKSB8fCAwKTsKICBpZiAoZGVjbGFyZWQgPiBtYXhCeXRlcykgcmV0dXJuIHsgb2s6IGZhbHNlLCByZXNwb25zZTogdG9vTGFyZ2UoKSB9OwoKICBpZiAoIXJlcXVlc3QuYm9keSkgcmV0dXJuIHsgb2s6IGZhbHNlLCByZXNwb25zZTogYmFkSnNvbigpIH07CgogIGNvbnN0IHJlYWRlciA9IHJlcXVlc3QuYm9keS5nZXRSZWFkZXIoKTsKICBjb25zdCBjaHVua3MgPSBbXTsKICBsZXQgdG90YWwgPSAwOwogIHRyeSB7CiAgICBmb3IgKDs7KSB7CiAgICAgIGNvbnN0IHsgZG9uZSwgdmFsdWUgfSA9IGF3YWl0IHJlYWRlci5yZWFkKCk7CiAgICAgIGlmIChkb25lKSBicmVhazsKICAgICAgdG90YWwgKz0gdmFsdWUuYnl0ZUxlbmd0aDsKICAgICAgaWYgKHRvdGFsID4gbWF4Qnl0ZXMpIHsKICAgICAgICB0cnkgeyBhd2FpdCByZWFkZXIuY2FuY2VsKCk7IH0gY2F0Y2ggeyAvKiBpZ25vcmUgKi8gfQogICAgICAgIHJldHVybiB7IG9rOiBmYWxzZSwgcmVzcG9uc2U6IHRvb0xhcmdlKCkgfTsKICAgICAgfQogICAgICBjaHVua3MucHVzaCh2YWx1ZSk7CiAgICB9CiAgfSBjYXRjaCAoZXJyKSB7CiAgICBjb25zb2xlLndhcm4oJ1tzbXNdIHJlYWQgYm9keSBmYWlsZWQ6JywgZXJyICYmIGVyci5tZXNzYWdlKTsKICAgIHJldHVybiB7IG9rOiBmYWxzZSwgcmVzcG9uc2U6IGJhZEpzb24oKSB9OwogIH0KCiAgY29uc3QgYnVmID0gbmV3IFVpbnQ4QXJyYXkodG90YWwpOwogIGxldCBvZmZzZXQgPSAwOwogIGZvciAoY29uc3QgYyBvZiBjaHVua3MpIHsKICAgIGJ1Zi5zZXQoYywgb2Zmc2V0KTsKICAgIG9mZnNldCArPSBjLmJ5dGVMZW5ndGg7CiAgfQoKICBsZXQgZGF0YTsKICB0cnkgewogICAgZGF0YSA9IEpTT04ucGFyc2UobmV3IFRleHREZWNvZGVyKCkuZGVjb2RlKGJ1ZikpOwogIH0gY2F0Y2ggewogICAgcmV0dXJuIHsgb2s6IGZhbHNlLCByZXNwb25zZTogYmFkSnNvbigpIH07CiAgfQogIGlmIChkYXRhID09PSBudWxsIHx8IHR5cGVvZiBkYXRhICE9PSAnb2JqZWN0JyB8fCBBcnJheS5pc0FycmF5KGRhdGEpKSB7CiAgICByZXR1cm4geyBvazogZmFsc2UsIHJlc3BvbnNlOiBiYWRKc29uKCkgfTsKICB9CiAgcmV0dXJuIHsgb2s6IHRydWUsIGRhdGEsIGJ5dGVzOiB0b3RhbCB9Owp9CgovKiog5Y+W56ys5LiA5Liq6Z2e56m65a2X56ym5Liy5a2X5q61ICovCmV4cG9ydCBmdW5jdGlvbiBwaWNrU3RyaW5nKG9iaiwga2V5cykgewogIGZvciAoY29uc3QgayBvZiBrZXlzKSB7CiAgICBjb25zdCB2ID0gb2JqW2tdOwogICAgaWYgKHR5cGVvZiB2ID09PSAnc3RyaW5nJykgewogICAgICBjb25zdCBzID0gdi50cmltKCk7CiAgICAgIGlmIChzLmxlbmd0aCA+IDApIHJldHVybiBzOwogICAgfQogIH0KICByZXR1cm4gbnVsbDsKfQo=
+// functions/_lib/ingest.js
+// 公共工具：统一响应、常量时间 token 校验、带上限的 JSON 读取。
+// 下划线目录不会被当成路由，只能被 Function 文件 import。
+
+export const MAX_BODY_BYTES = 256 * 1024; // 256KB
+
+/** 统一 JSON 响应（禁止缓存，避免敏感数据被 CDN 缓存） */
+export function json(data, status = 200, extraHeaders = {}) {
+  return new Response(JSON.stringify(data), {
+    status,
+    headers: {
+      'content-type': 'application/json; charset=utf-8',
+      'cache-control': 'no-store',
+      ...extraHeaders,
+    },
+  });
+}
+
+function toBytes(s) {
+  return new TextEncoder().encode(s);
+}
+
+/**
+ * 常量时间比较：逐字节异或累加，长度不同也走完整循环。
+ * 不能用 === 比较 token（字符串比较是短路的，存在时序泄露）。
+ */
+export function safeEqual(a, b) {
+  const x = toBytes(String(a));
+  const y = toBytes(String(b));
+  const len = Math.max(x.length, y.length);
+  let diff = x.length ^ y.length;
+  for (let i = 0; i < len; i++) {
+    diff |= (x[i] ?? 0) ^ (y[i] ?? 0);
+  }
+  return diff === 0;
+}
+
+/**
+ * 校验 token：
+ *  1) 未配置 WEBHOOK_TOKEN → 一律拒绝
+ *  2) 优先 X-Webhook-Token
+ *  3) 其次 Authorization: Bearer <token>
+ */
+export function checkToken(request, env) {
+  const expected = env.WEBHOOK_TOKEN;
+  if (typeof expected !== 'string' || expected.length === 0) {
+    console.warn('[sms] WEBHOOK_TOKEN not configured, reject all requests');
+    return false;
+  }
+
+  const direct = request.headers.get('x-webhook-token');
+  if (typeof direct === 'string' && safeEqual(direct.trim(), expected)) {
+    return true;
+  }
+
+  const auth = request.headers.get('authorization') || '';
+  const m = /^Bearer\s+(.+)$/i.exec(auth.trim());
+  if (m && safeEqual(m[1].trim(), expected)) {
+    return true;
+  }
+
+  return false;
+}
+
+/**
+ * 读取 JSON 并做大小限制：
+ *  - Content-Length 超限直接 413；
+ *  - 无 Content-Length（chunked）时边读边计数，超限立即取消返回 413；
+ *  - 解析失败返回 400。
+ * 返回 { ok: true, data, bytes } 或 { ok: false, response }。
+ */
+export async function readJsonLimited(request, maxBytes = MAX_BODY_BYTES) {
+  const tooLarge = () =>
+    json({ ok: false, error: 'payload too large', maxBytes }, 413);
+  const badJson = () => json({ ok: false, error: 'invalid json' }, 400);
+
+  const declared = Number(request.headers.get('content-length') || 0);
+  if (declared > maxBytes) return { ok: false, response: tooLarge() };
+
+  if (!request.body) return { ok: false, response: badJson() };
+
+  const reader = request.body.getReader();
+  const chunks = [];
+  let total = 0;
+  try {
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      total += value.byteLength;
+      if (total > maxBytes) {
+        try { await reader.cancel(); } catch { /* ignore */ }
+        return { ok: false, response: tooLarge() };
+      }
+      chunks.push(value);
+    }
+  } catch (err) {
+    console.warn('[sms] read body failed:', err && err.message);
+    return { ok: false, response: badJson() };
+  }
+
+  const buf = new Uint8Array(total);
+  let offset = 0;
+  for (const c of chunks) {
+    buf.set(c, offset);
+    offset += c.byteLength;
+  }
+
+  let data;
+  try {
+    data = JSON.parse(new TextDecoder().decode(buf));
+  } catch {
+    return { ok: false, response: badJson() };
+  }
+  if (data === null || typeof data !== 'object' || Array.isArray(data)) {
+    return { ok: false, response: badJson() };
+  }
+  return { ok: true, data, bytes: total };
+}
+
+/** 取第一个非空字符串字段 */
+export function pickString(obj, keys) {
+  for (const k of keys) {
+    const v = obj[k];
+    if (typeof v === 'string') {
+      const s = v.trim();
+      if (s.length > 0) return s;
+    }
+  }
+  return null;
+}
