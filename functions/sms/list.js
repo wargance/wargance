@@ -1,1 +1,42 @@
-Ly8gZnVuY3Rpb25zL3Ntcy9saXN0LmpzICDihpIgIOi3r+eUsSBHRVQgL3Ntcy9saXN0CmltcG9ydCB7IGpzb24gfSBmcm9tICcuLi9fbGliL2luZ2VzdC5qcyc7CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gb25SZXF1ZXN0R2V0KGNvbnRleHQpIHsKICBjb25zdCB7IGVudiB9ID0gY29udGV4dDsKCiAgLy8g5pyA6L+RIDEwMCDmnaHkuJQgMTQg5aSp5YaF77yM5oyJIGlkIOWAkuW6j++8iGlkIOiHquWiniA9IOWIsOi+vumhuuW6j++8ieOAggogIC8vIDE0IOWkqei+ueeVjOeUqCBTUUwg6Ieq5bex55qEIGRhdGV0aW1lKCdub3cnLCctMTQgZGF5cycp77yM5LiN6KaB55SoIEpTIOS8oOaXtumXtOS4su+8jAogIC8vIOWboOS4uiBTUUxpdGUg55qE5paH5pys5qC85byP5pivICdZWVlZLU1NLUREIEhIOk1NOlNTJ++8iFVUQyDml6AgWu+8ie+8jOWSjCB0b0lTT1N0cmluZyDkuI3kuIDoh7TjgIIKICBjb25zdCBTUUwgPSBgCiAgICBTRUxFQ1QgaWQsIGZyb21fYWRkciwgdGV4dCwgcmVjZWl2ZWRfYXQKICAgICAgRlJPTSBzbXMKICAgICBXSEVSRSByZWNlaXZlZF9hdCA+PSBkYXRldGltZSgnbm93JywgJy0xNCBkYXlzJykKICAgICBPUkRFUiBCWSBpZCBERVNDCiAgICAgTElNSVQgMTAwCiAgYDsKCiAgbGV0IHJvd3M7CiAgdHJ5IHsKICAgIGNvbnN0IHJlcyA9IGF3YWl0IGVudi5EQi5wcmVwYXJlKFNRTCkuYWxsKCk7CiAgICByb3dzID0gcmVzPy5yZXN1bHRzID8/IFtdOwogIH0gY2F0Y2ggKGVycikgewogICAgY29uc29sZS5lcnJvcignW3Ntc10gbGlzdCBmYWlsZWQ6JywgZXJyICYmIGVyci5tZXNzYWdlKTsKICAgIHJldHVybiBqc29uKHsgb2s6IGZhbHNlLCBlcnJvcjogJ3F1ZXJ5IGZhaWxlZCcgfSwgNTAwKTsKICB9CgogIHJldHVybiBqc29uKHsKICAgIG9rOiB0cnVlLAogICAgY291bnQ6IHJvd3MubGVuZ3RoLAogICAgaXRlbXM6IHJvd3MubWFwKChyKSA9PiAoewogICAgICBpZDogci5pZCwKICAgICAgZnJvbTogci5mcm9tX2FkZHIsCiAgICAgIHRleHQ6IHIudGV4dCwKICAgICAgLy8g6L2s5oiQ5bimIFog55qEIElTTyDlrZfnrKbkuLLvvIzliY3nq68gbmV3IERhdGUoKSDop6PmnpDmiJDmnKzlnLDml7bpl7QKICAgICAgcmVjZWl2ZWRfYXQ6IHIucmVjZWl2ZWRfYXQgPyByLnJlY2VpdmVkX2F0LnJlcGxhY2UoJyAnLCAnVCcpICsgJ1onIDogbnVsbCwKICAgIH0pKSwKICB9KTsKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIG9uUmVxdWVzdCgpIHsKICByZXR1cm4ganNvbih7IG9rOiBmYWxzZSwgZXJyb3I6ICdtZXRob2Qgbm90IGFsbG93ZWQnIH0sIDQwNSwgeyBhbGxvdzogJ0dFVCcgfSk7Cn0K
+// functions/sms/list.js  →  路由 GET /sms/list
+import { json } from '../_lib/ingest.js';
+
+export async function onRequestGet(context) {
+  const { env } = context;
+
+  // 最近 100 条且 14 天内，按 id 倒序（id 自增 = 到达顺序）。
+  // 14 天边界用 SQL 自己的 datetime('now','-14 days')，不要用 JS 传时间串，
+  // 因为 SQLite 的文本格式是 'YYYY-MM-DD HH:MM:SS'（UTC 无 Z），和 toISOString 不一致。
+  const SQL = `
+    SELECT id, from_addr, text, received_at
+      FROM sms
+     WHERE received_at >= datetime('now', '-14 days')
+     ORDER BY id DESC
+     LIMIT 100
+  `;
+
+  let rows;
+  try {
+    const res = await env.DB.prepare(SQL).all();
+    rows = res?.results ?? [];
+  } catch (err) {
+    console.error('[sms] list failed:', err && err.message);
+    return json({ ok: false, error: 'query failed' }, 500);
+  }
+
+  return json({
+    ok: true,
+    count: rows.length,
+    items: rows.map((r) => ({
+      id: r.id,
+      from: r.from_addr,
+      text: r.text,
+      // 转成带 Z 的 ISO 字符串，前端 new Date() 解析成本地时间
+      received_at: r.received_at ? r.received_at.replace(' ', 'T') + 'Z' : null,
+    })),
+  });
+}
+
+export async function onRequest() {
+  return json({ ok: false, error: 'method not allowed' }, 405, { allow: 'GET' });
+}
