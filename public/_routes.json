@@ -1,1 +1,5 @@
-ewogICJ2ZXJzaW9uIjogMSwKICAiaW5jbHVkZSI6IFsiL3NtcyIsICIvc21zL2xpc3QiLCAiL2xpc3QiXSwKICAiZXhjbHVkZSI6IFtdCn0K
+{
+  "version": 1,
+  "include": ["/sms", "/sms/list", "/list"],
+  "exclude": []
+}
